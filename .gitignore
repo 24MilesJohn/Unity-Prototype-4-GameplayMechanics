@@ -1,0 +1,13 @@
+# Keep Unity sources and project configuration only.
+/*
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/.gitignore
+!/README.md
+.DS_Store
+*.keystore
+*.p12
+*.pem
+*.pfx
+.env*
